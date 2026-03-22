@@ -1,0 +1,34 @@
+{
+  "server": {
+    "host": "blocksmc.com",
+    "port": 25565
+  },
+  "team": "red",
+  "accounts": [
+    {
+      "username": "elysian20110",
+      "password": null,
+      "serverPassword": "woww"
+    },
+    {
+      "username": "316",
+      "password": null,
+      "serverPassword": "woww"
+    },
+    {
+      "username": "larpcat",
+      "password": null,
+      "serverPassword": "woww"
+    }
+  ],
+  "monitored": [
+    "elysian20110",
+    "larpcat",
+    "316",
+    "backz",
+    "twicesay",
+    "owaine",
+    "fraud",
+    "bblurr"
+  ]
+}
